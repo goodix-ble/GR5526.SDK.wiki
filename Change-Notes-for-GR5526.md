@@ -1,3 +1,31 @@
+## [v1.0.3](https://github.com/goodix-ble/GR5526.SDK/releases/tag/v1.0.3)
+> GR5526 Official SDK v1.0.3, Released By Goodix
+
+-   系统相关
+    -   解决加密验签情况下固件升级失败的异常
+    -   优化sct文件导致加密场景下的异常
+    -   优化晶振引脚被占用导致的应用不能启动的异常
+    -   优化慢速时钟校准策略
+
+-   外设相关
+    -   优化Lvgl 示例工程的系列Bug
+    -   增加 Lvgl 831 Watch Demo工程
+    -   优化I2C、ADC外设驱动
+    -   关闭未使用的外设时钟, 降低功耗
+    -   增加x-flash ID读取接口
+    -   修复 app_rtc 驱动时间跳变的异常
+    -   解决ITM打印无效的问题
+    -   优化QSPI 内存映射模式下使用的Flash指令时序
+
+-   蓝牙相关
+    -   优化休眠情况下BLE多连接易断连的问题
+    -   优化扩展广播下可能的内存泄露
+    -   优化BLE Tx Rx某些情况下的异常
+    -   MAC地址算法优化
+
+***
+
+
 ## [v1.0.2](https://github.com/goodix-ble/GR5526.SDK/releases/tag/v1.0.2)
 
 1. GR5526 Official SDK v1.0.2, Released By Goodix

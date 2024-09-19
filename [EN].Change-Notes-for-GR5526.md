@@ -28,6 +28,19 @@
 3. Resolved Bluetooth LE TX/RX exceptions in certain scenarios.
 4. Optimized the MAC address de-duplication algorithm.
 
+
+### [v1.0.3_patch]
+
+- change(s) based on v1.0.3:
+
+|  NO.    |   Notes   |   Ref   |
+| ---- | ---- | ---- |
+|   1   |  Feat    |   [Support 4-Bytes Address NorFlash for QSPI Driver](https://github.com/goodix-ble/GR5526.SDK/issues/16)   |
+|   2   |   Bug   |   [Lvgl cannot draw 360° ARC if rotating any degree when drawing arc](https://github.com/goodix-ble/GR5526.SDK/issues/17)   |
+|   3   |   Feat    |   [To support external flash as image cache space for DFU/OTA (for SDK v1.0.3)](https://github.com/goodix-ble/GR5526.SDK/issues/18)    |
+
+
+
 ***
 
 

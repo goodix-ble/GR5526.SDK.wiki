@@ -29,17 +29,18 @@
 4. Optimized the MAC address de-duplication algorithm.
 
 
-### [v1.0.3_patch]
+### v1.0.3_patch_1
 
 - change(s) based on v1.0.3:
 
-|  NO.    |   Notes   |   Ref   |
+|  NO. |   Notes  |   Ref   |
 | ---- | ---- | ---- |
-|   1   |  Feat    |   [Support 4-Bytes Address NorFlash for QSPI Driver](https://github.com/goodix-ble/GR5526.SDK/issues/16)   |
-|   2   |   Bug   |   [Lvgl cannot draw 360° ARC if rotating any degree when drawing arc](https://github.com/goodix-ble/GR5526.SDK/issues/17)   |
-|   3   |   Feat    |   [To support external flash as image cache space for DFU/OTA (for SDK v1.0.3)](https://github.com/goodix-ble/GR5526.SDK/issues/18)    |
-
-
+|   1  |  Feat  |   [Support 4-Bytes Address NorFlash for QSPI Driver](https://github.com/goodix-ble/GR5526.SDK/issues/16)   |
+|   2  |   Bug  |   [Lvgl cannot draw 360° ARC if rotating any degree when drawing arc](https://github.com/goodix-ble/GR5526.SDK/issues/17)   |
+|   3  |   Feat |   [To support external flash as image cache space for DFU/OTA (for SDK v1.0.3)](https://github.com/goodix-ble/GR5526.SDK/issues/18) |
+|   4  |   Bug  |  [the sawtooth issue happen when drawing arc to some angles with gpu-lvgl](https://github.com/goodix-ble/GR5526.SDK/issues/19) |
+|   5  |   Bug  |  [When the BLE stack is turned on but ADV is turned off, the system leaks electricity after a period of sleep](https://github.com/goodix-ble/GR5526.SDK/issues/21) |
+|   6  |   Bug  |  [Optimize the sdk lib to remove the debug info](https://github.com/goodix-ble/GR5526.SDK/issues/23) |
 
 ***
 

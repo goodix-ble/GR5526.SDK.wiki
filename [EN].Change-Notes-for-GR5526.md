@@ -1,7 +1,7 @@
 ## [v1.0.3](https://github.com/goodix-ble/GR5526.SDK/releases/tag/v1.0.3)
 > GR5526 Official SDK v1.0.3, Released By Goodix
 
-### 1. System
+**1. System**
 
 1. Optimized pwr_mgmt_ultra_sleep implementation.
 2. Resolved firmware upgrade failures during encryption and signature verification.
@@ -10,7 +10,7 @@
 5. Improved the slow clock calibration strategy.
 6. Upgraded the version of IAR IDE (V9.40.1 and later versions required).
 
-### 2. Peripheral
+**2. Peripheral**
 
 1. Fixed bugs for the LVGL example project.
 2. Added the LVGL 831 watch demo project.
@@ -21,7 +21,7 @@
 7. Resolved the exception that ITM printing did not work.
 8. Optimized the timing of Flash instructions used in QSPI memory mapped mode.
 
-### 3. Bluetooth
+**3. Bluetooth**
 
 1. Fixed the disconnection issues in Bluetooth LE multi-connection scenarios in sleep status.
 2. Resolved possible memory leak in extended advertising scenarios.
